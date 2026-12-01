@@ -15,8 +15,8 @@ jobs:
         with:
           persist-credentials: false
       - id: publish
-        # A pre-release commit of mago-ski 0.5.0 (branch feat/0.5.0-skill-check).
-        uses: mago-foundation/mago-ski/publish@251cea70ac5cd9c85e6419596a0cae475d01b853
+        # Mago SKI Skill Publish v0.5.0 from the GitHub Marketplace.
+        uses: mago-foundation/skill-publish@v0.5.0
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: published-by-bundle
